@@ -1,0 +1,333 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.categorylist {
+  color: white;
+  padding: 10px 16px;
+  margin: 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.expenseform {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.formbutton {
+  color: white;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+.expenselog {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+/* ── Layout ── */
+.app-wrapper {
+  min-height: 100vh;
+  background-color: #f6f5f3;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.app-container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+/* ── Header ── */
+.app-header {
+  text-align: center;
+  padding: 32px 0 8px;
+}
+
+.app-header h1 {
+  font-size: 22px;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.app-header p {
+  font-size: 14px;
+  color: #888;
+  margin: 4px 0 0;
+}
+
+/* ── Nav ── */
+.app-nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 0 0;
+}
+
+.nav-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  border: 1px solid #d8d8d8;
+  background: transparent;
+  color: #555;
+  transition: all 0.15s ease;
+}
+
+.nav-pill.active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+  font-weight: 500;
+}
+
+.nav-pill i {
+  font-size: 14px;
+}
+
+/* ── Main ── */
+.app-main {
+  margin-top: 24px;
+}
+
+/* ── Card ── */
+.card {
+  background: #fff;
+  border: 0.5px solid #e4e4e0;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #fafaf8;
+  border-bottom: 0.5px solid #f0efeb;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.card-title .category-icon {
+  font-size: 16px;
+}
+
+.card-badge {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  background: #f0efeb;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+/* ── Expense list ── */
+.expense-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.expense-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 0.5px solid #f0efeb;
+}
+
+.expense-item:last-child {
+  border-bottom: none;
+}
+
+.expense-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.expense-description {
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+.expense-date {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.expense-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.expense-amount {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.delete-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #c0392b;
+  background: #fff5f5;
+  border: 0.5px solid #f5c6c6;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn i {
+  font-size: 12px;
+}
+
+/* ── Empty state ── */
+.empty-state {
+  text-align: center;
+  padding: 32px 0;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* ── Pie chart card ── */
+.pie-card {
+  background: #fff;
+  border: 0.5px solid #e4e4e0;
+  border-radius: 12px;
+  padding: 4rem;
+  margin-bottom: 16px;
+}
+
+.pie-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.pie-card-label {
+  font-size: 0.5rem;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.pie-card-total {
+  font-size: 13px;
+  color: #888;
+}
+
+.pie-chart-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* ── Monthly view ── */
+.monthly-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.monthly-filter-bar span {
+  font-size: 13px;
+  color: #888;
+}
+
+.filter-pills {
+  display: flex;
+  gap: 6px;
+}
+
+.filter-pill {
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 400;
+  border: 0.5px solid #d8d8d8;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-pill.active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+  font-weight: 500;
+}
+
+.month-group-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #fafaf8;
+  border-bottom: 0.5px solid #f0efeb;
+}
+
+.month-group-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.month-group-total {
+  font-size: 13px;
+  color: #888;
+}
+
+.category-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  border-bottom: 0.5px solid #f0efeb;
+  font-size: 13px;
+  color: #555;
+}
+
+.category-row:last-child {
+  border-bottom: none;
+}
+
+.category-row-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.category-row-amount {
+  font-weight: 500;
+  color: #1a1a1a;
+}
