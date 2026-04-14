@@ -11,7 +11,7 @@ export default function ExpenseForm({ selectedCategory, onAddExpense }) {
       category: selectedCategory,
       description,
       amount: parseFloat(amount),
-      date, // use the selected date instead of hardcoded today
+      date,
     });
     setDescription("");
     setAmount("");

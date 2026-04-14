@@ -5,8 +5,8 @@ const CATEGORIES = [
   { id: "food", label: "Food & Dining", icon: "🍜", color: "#D85A30" },
   { id: "transport", label: "Transport", icon: "🚌", color: "#378ADD" },
   { id: "entertainment", label: "Entertainment", icon: "🎬", color: "#888780" },
-  { id: "shopping", label: "Shopping", icon: "🛍️", color: "#639922" },
-  { id: "other", label: "Other", icon: "📦", color: "#534AB7" },
+  { id: "shopping", label: "Shopping", icon: "🛍️", color: "#c3d453" },
+  { id: "other", label: "Other", icon: "📦", color: "#555458" },
 ];
 
 export default function ExpensePieChart({ expenses = [] }) {
@@ -44,12 +44,13 @@ export default function ExpensePieChart({ expenses = [] }) {
             data={chartData}
             cx="50%"
             cy="50%"
-            innerRadius={60}
+            innerRadius={45}
             outerRadius={90}
-            paddingAngle={3}
+            paddingAngle={0}
             dataKey="value"
             label={({ percent }) => `${(percent * 100).toFixed(0)}%`}
             labelLine={true}
+            isAnimationActive={false}
           >
             {chartData.map((entry, index) => (
               <Cell key={index} fill={entry.color} />
